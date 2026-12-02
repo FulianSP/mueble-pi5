@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+_patch*.py
+salida/pg-*.png
+*.tmp
+.DS_Store
+*.FCBak

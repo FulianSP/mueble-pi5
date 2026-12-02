@@ -1,0 +1,12 @@
+Codigo,Pieza,Cantidad,Largo_mm,Ancho_mm,Espesor_mm,Material,Mecanizados
+F01,Frontal,1,560,340,18,MDF,Ventana 122x190.5 + 6 alojamientos + 6 taladros M4
+F02,Trasero,1,560,340,18,MDF,2 puertos Ø40 + boca I/O 82x18 + jack + interruptor + ventilador + 16 taladros
+L01,Lateral izquierdo,1,340,174,18,MDF,
+L02,Lateral derecho,1,340,174,18,MDF,
+T01,Tapa,1,524,174,18,MDF,
+B01,Base,1,524,174,18,MDF,5 ranuras de ventilacion
+D01,Divisorio izquierdo,1,304,174,18,MDF,1 pasacables Ø14
+D02,Divisorio derecho,1,304,174,18,MDF,1 pasacables Ø14
+R01,Refuerzo izquierdo,1,179,174,12,MDF,Ventana Ø120
+R02,Refuerzo derecho,1,179,174,12,MDF,Ventana Ø120
+Z01,Bisel,1,160,230,18,MDF,Ventana 112x180 + 6 taladros Ø4.5
