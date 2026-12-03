@@ -6,6 +6,34 @@ Diseño paramétrico en FreeCAD, planos A3 para carpintero y DXF listos para cor
 
 ![Vista isométrica](docs/preview-portada.png)
 
+## Versiones
+
+| | **v1 · Prisma** | **v2 · Edición Atelier** |
+|---|---|---|
+| Cuerpo | 560 × 340 × 210 mm, frontal recto | **524 × 340 × 255/205 mm**, frontal inclinado 8,37° |
+| Volumen | 2 × 7,55 L netos, Fb 55 Hz | 2 × 7,56 L netos, Fb 55 Hz |
+| Frente | rejilla fija y bisel atornillado | **velo textil magnético** con tres pieles |
+| Base | patas vistas | **zócalo flotante con LED** y patas de latón |
+| Archivos | raíz del repositorio | carpeta [`v2/`](v2/) |
+
+La v1 se mantiene intacta. La v2 es una reinterpretación completa —no un cambio de acabado— y tiene su propia documentación en **[v2/LEEME.md](v2/LEEME.md)**.
+
+### v2 · Edición Atelier
+
+![PiConsole 6 Edición Atelier](v2/salida/preview-atelier.png)
+
+Consola baja con el frontal inclinado para orientar los altavoces y romper las paredes paralelas, frente de tela tensada sobre un marco magnético, bisel de pantalla en roble, zócalo flotante con luz cálida y mando de volumen en la tapa.
+
+- Planos A3 (8 hojas): [`v2/salida/PiConsole6-Atelier-planos.pdf`](v2/salida/PiConsole6-Atelier-planos.pdf)
+- Modelo 3D STEP: [`v2/salida/PiConsole6-Atelier.step`](v2/salida/PiConsole6-Atelier.step)
+- DXF de corte (16 piezas): [`v2/salida/dxf/`](v2/salida/dxf/)
+
+> Los diámetros de los altavoces son estimaciones de referencia. **Mídelos antes de cortar** y regenera el modelo y los DXF.
+
+---
+
+Los apartados siguientes describen la **v1**.
+
 ## Especificaciones
 
 | Dato | Valor |
@@ -20,7 +48,7 @@ Diseño paramétrico en FreeCAD, planos A3 para carpintero y DXF listos para cor
 | Pantalla | Touch Display 2 en vertical, bisel Z01 |
 | Peso | 10,2 kg vacío · 14,2 kg montado |
 
-## Contenido
+## Contenido de la v1
 
 ```
 PiConsole6-planos.pdf   8 hojas A3: portada, alzados, secciones, despiece, detalles, conexionado

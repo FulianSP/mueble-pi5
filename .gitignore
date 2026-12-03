@@ -5,3 +5,7 @@ salida/pg-*.png
 *.tmp
 .DS_Store
 *.FCBak
+mesh.json
+model.log
+diag-*.png
+zoom-*.png
