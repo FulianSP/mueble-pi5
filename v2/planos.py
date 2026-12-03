@@ -568,7 +568,7 @@ def p5(pdf):
     nota(ax, 256, 160, [
         "No incluidos en la lista de corte:",
         "• 4 patas de latón Ø30 × 10 mm (torneadas).",
-        "• 4 imanes Ø10 × 3 mm en el bisel y 8 en la rejilla.",
+        "• 6 imanes Ø10 × 3 mm en el bisel y 8 en la rejilla.",
         "• Tubos PVC Ø40 × 135 mm (puertos) y Ø110 × 100 mm",
         "  (cámaras de medios).",
         "• Tela acústica, junta de 2 mm y tira LED de 2700 K.",

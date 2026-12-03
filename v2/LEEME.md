@@ -108,7 +108,7 @@ Los DXF usan capas separadas: `CORTE`, `TALADRO`, `POCKET` y `GRABADO`.
 No incluidos en la lista de corte:
 
 - 4 patas de latón Ø30 × 10 mm (torneadas).
-- 4 imanes Ø10 × 3 en el bisel y 8 en la rejilla (más sus parejas en el frontal).
+- 6 imanes Ø10 × 3 en el bisel y 8 en la rejilla, con sus parejas alojadas en el frontal (28 en total).
 - Tubos de PVC Ø40 × 135 (puertos) y Ø110 × 100 (medios).
 - Tela acústica, junta de 2 mm, tira LED de 2700 K, mando encoder y fuente.
 
