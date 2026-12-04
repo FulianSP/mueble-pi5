@@ -1,0 +1,14 @@
+codigo,pieza,cantidad,material,medidas,mecanizados
+L01/L02,Lateral,2,MDF 18,240 x 184,Taladros de union
+B01,Base,1,MDF 18,820 x 253,4 ranuras de ventilacion; taladros
+T01,Tapa,1,Roble 18,830 x 260,Alojamiento encoder Ø8,4; piloto Ø46
+F01,Bafle,1,MDF 18,784 x 184,Ventana 196 x 114; 6 altavoces; 12 imanes
+R01,Trasero,1,MDF 18,784 x 184,Puerta 110 x 140; 2 x Ø40; 6 tornillos
+D01/D02,Divisorio,2,MDF 18,204 x 184,
+G01,Rejilla,1,Roble 12,820 x 184,6 aberturas; hueco 224 x 144; 8 imanes
+G02,Piel listones,1,Roble 12,820 x 184,14 listones de 55 mm
+G03,Piel perforada,1,Acero 1,5,820 x 184,Ø3 cada 12 mm
+Z01,Bisel,1,Roble 13,220 x 140,Ventana 172 x 102; rebaje 196 x 114 x 6; 4 imanes
+Z02,Tapa pantalla,1,MDF 3,200 x 118,Ranura de cables
+M01,Puerta,1,Roble 18,140 x 170,Jack; interruptor; rejilla ventilador; 6 tornillos
+R02/R03,Refuerzo,2,MDF 12,259 x 60,

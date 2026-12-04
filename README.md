@@ -8,15 +8,18 @@ Diseño paramétrico en FreeCAD, planos A3 para carpintero y DXF listos para cor
 
 ## Versiones
 
-| | **v1 · Prisma** | **v2 · Edición Atelier** |
-|---|---|---|
-| Cuerpo | 560 × 340 × 210 mm, frontal recto | **524 × 340 × 255/205 mm**, frontal inclinado 8,37° |
-| Volumen | 2 × 7,55 L netos, Fb 55 Hz | 2 × 7,56 L netos, Fb 55 Hz |
-| Frente | rejilla fija y bisel atornillado | **velo textil magnético** con tres pieles |
-| Base | patas vistas | **zócalo flotante con LED** y patas de latón |
-| Archivos | raíz del repositorio | carpeta [`v2/`](v2/) |
+| | **v1 · Prisma** | **v2 · Edición Atelier** | **v3 · Horizonte** |
+|---|---|---|---|
+| Cuerpo | 560 × 340 × 210 mm, frontal recto | **524 × 340 × 255/205 mm**, frontal inclinado 8,37° | **820 × 220 × 240 mm**, frontal recto apaisado |
+| Volumen | 2 × 7,55 L netos, Fb 55 Hz | 2 × 7,56 L netos, Fb 55 Hz | 2 × 7,56 L netos, Fb 55 Hz |
+| Frente | rejilla fija y bisel atornillado | **velo textil magnético** con tres pieles | **lino tensado sobre marco de roble** + 2 pieles |
+| Base | patas vistas | **zócalo flotante con LED** y patas de latón | **4 patas torneadas de roble** + regatón de latón |
+| Pantalla | vertical | vertical | **7" apaisada** |
+| Archivos | raíz del repositorio | carpeta [`v2/`](v2/) | carpeta [`v3/`](v3/) |
 
-La v1 se mantiene intacta. La v2 es una reinterpretación completa —no un cambio de acabado— y tiene su propia documentación en **[v2/LEEME.md](v2/LEEME.md)**.
+La v1 se mantiene intacta. La v2 es una reinterpretación completa —no un cambio de acabado— y tiene su propia documentación en **[v2/LEEME.md](v2/LEEME.md)**. La v3 vuelve a cambiar el lenguaje: baja, ancha y con el frente de lino; su guía está en **[v3/LEEME.md](v3/LEEME.md)**.
+
+> **Compatibilidad de archivos:** los PDF se han regenerado a **PDF 1.4** con fuentes embebidas y los ZIP se han reconstruido con `zip -X`; se verifican con Ghostscript, `pdftotext` y `unzip -t`. Si algún visor antiguo no abre un PDF, cada hoja tiene su **PNG equivalente** en la carpeta `planos-png/` o `salida/plano-01..08.png`.
 
 ### v2 · Edición Atelier
 
@@ -27,6 +30,17 @@ Consola baja con el frontal inclinado para orientar los altavoces y romper las p
 - Planos A3 (8 hojas): [`v2/salida/PiConsole6-Atelier-planos.pdf`](v2/salida/PiConsole6-Atelier-planos.pdf)
 - Modelo 3D STEP: [`v2/salida/PiConsole6-Atelier.step`](v2/salida/PiConsole6-Atelier.step)
 - DXF de corte (16 piezas): [`v2/salida/dxf/`](v2/salida/dxf/)
+
+### v3 · Edición Horizonte
+
+![PiConsole 6 Edición Horizonte](v3/salida/preview-horizonte.png)
+
+La consola se tumba: 820 mm de ancho, 220 de alto y la pantalla de 7" en horizontal. El frente es un paño de lino tensado sobre un marco de roble con tres pieles intercambiables; el cuerpo se lacó en gris cálido y se separa del suelo con cuatro patas torneadas de roble y regatón de latón. Mantiene las dos cámaras de 7,56 L netos y la afinación de 55 Hz.
+
+- Planos A3 (8 hojas): [`v3/salida/PiConsole6-Horizonte-planos.pdf`](v3/salida/PiConsole6-Horizonte-planos.pdf)
+- Modelo 3D STEP: [`v3/salida/PiConsole6-Horizonte.step`](v3/salida/PiConsole6-Horizonte.step)
+- DXF de corte (16 piezas): [`v3/salida/dxf/`](v3/salida/dxf/)
+- Guía de montaje: [`v3/LEEME.md`](v3/LEEME.md)
 
 > Los diámetros de los altavoces son estimaciones de referencia. **Mídelos antes de cortar** y regenera el modelo y los DXF.
 
