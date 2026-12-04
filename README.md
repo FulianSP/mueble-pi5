@@ -8,16 +8,16 @@ Diseño paramétrico en FreeCAD, planos A3 para carpintero y DXF listos para cor
 
 ## Versiones
 
-| | **v1 · Prisma** | **v2 · Edición Atelier** | **v3 · Horizonte** |
-|---|---|---|---|
-| Cuerpo | 560 × 340 × 210 mm, frontal recto | **524 × 340 × 255/205 mm**, frontal inclinado 8,37° | **820 × 220 × 240 mm**, frontal recto apaisado |
-| Volumen | 2 × 7,55 L netos, Fb 55 Hz | 2 × 7,56 L netos, Fb 55 Hz | 2 × 7,56 L netos, Fb 55 Hz |
-| Frente | rejilla fija y bisel atornillado | **velo textil magnético** con tres pieles | **lino tensado sobre marco de roble** + 2 pieles |
-| Base | patas vistas | **zócalo flotante con LED** y patas de latón | **4 patas torneadas de roble** + regatón de latón |
-| Pantalla | vertical | vertical | **7" apaisada** |
-| Archivos | raíz del repositorio | carpeta [`v2/`](v2/) | carpeta [`v3/`](v3/) |
+| | **v1 · Prisma** | **v2 · Edición Atelier** | **v3 · Horizonte** | **v4 · Cápsula** |
+|---|---|---|---|---|
+| Cuerpo | 560 × 340 × 210 mm, frontal recto | **524 × 340 × 255/205 mm**, frontal inclinado 8,37° | **820 × 220 × 240 mm**, frontal recto apaisado | **540 × 262 × 236 mm**, planta curva R80 |
+| Volumen | 2 × 7,55 L netos, Fb 55 Hz | 2 × 7,56 L netos, Fb 55 Hz | 2 × 7,56 L netos, Fb 55 Hz | 2 × 7,55 L netos, Fb 55 Hz |
+| Frente | rejilla fija y bisel atornillado | **velo textil magnético** con tres pieles | **lino tensado sobre marco de roble** + 2 pieles | **frente acolchado de lino** |
+| Base | patas vistas | **zócalo flotante con LED** y patas de latón | **4 patas torneadas de roble** + regatón de latón | **topes de goma enrasados** |
+| Pantalla | vertical | vertical | **7" apaisada** | **7" embutida en la tapa** |
+| Archivos | raíz del repositorio | carpeta [`v2/`](v2/) | carpeta [`v3/`](v3/) | carpeta [`v4/`](v4/) |
 
-La v1 se mantiene intacta. La v2 es una reinterpretación completa —no un cambio de acabado— y tiene su propia documentación en **[v2/LEEME.md](v2/LEEME.md)**. La v3 vuelve a cambiar el lenguaje: baja, ancha y con el frente de lino; su guía está en **[v3/LEEME.md](v3/LEEME.md)**.
+La v1 se mantiene intacta. La v2 es una reinterpretación completa —no un cambio de acabado— y tiene su propia documentación en **[v2/LEEME.md](v2/LEEME.md)**. La v3 vuelve a cambiar el lenguaje: baja, ancha y con el frente de lino; su guía está en **[v3/LEEME.md](v3/LEEME.md)**. La v4 es la versión transportable: una cápsula curva con banda de contrachapado, pantalla en la tapa y asa de cuero; su guía está en **[v4/LEEME.md](v4/LEEME.md)**.
 
 > **Compatibilidad de archivos:** los PDF se han regenerado a **PDF 1.4** con fuentes embebidas y los ZIP se han reconstruido con `zip -X`; se verifican con Ghostscript, `pdftotext` y `unzip -t`. Si algún visor antiguo no abre un PDF, cada hoja tiene su **PNG equivalente** en la carpeta `planos-png/` o `salida/plano-01..08.png`.
 
@@ -41,6 +41,17 @@ La consola se tumba: 820 mm de ancho, 220 de alto y la pantalla de 7" en horizon
 - Modelo 3D STEP: [`v3/salida/PiConsole6-Horizonte.step`](v3/salida/PiConsole6-Horizonte.step)
 - DXF de corte (16 piezas): [`v3/salida/dxf/`](v3/salida/dxf/)
 - Guía de montaje: [`v3/LEEME.md`](v3/LEEME.md)
+
+### v4 · Edición Cápsula
+
+![PiConsole 6 Edición Cápsula](v4/salida/preview-capsula.png)
+
+La consola se convierte en una cápsula: 540 × 262 × 236 mm con planta curva R80, banda de contrachapado flexible de 2 × 8 mm, tapa y base con labio de 2 mm y frente acolchado de lino. La pantalla de 7" va embutida en la tapa y el asa de cuero, en un rebaje trasero, la hace transportable. Mantiene las dos cámaras de 7,55 L netos y la afinación de 55 Hz en una envolvente un 34 % menor que la v3.
+
+- Planos A3 (8 hojas): [`v4/salida/PiConsole6-Capsula-planos.pdf`](v4/salida/PiConsole6-Capsula-planos.pdf)
+- Modelo 3D STEP: [`v4/salida/PiConsole6-Capsula.step`](v4/salida/PiConsole6-Capsula.step)
+- DXF de corte (16 piezas): [`v4/salida/dxf/`](v4/salida/dxf/)
+- Guía de montaje: [`v4/LEEME.md`](v4/LEEME.md)
 
 > Los diámetros de los altavoces son estimaciones de referencia. **Mídelos antes de cortar** y regenera el modelo y los DXF.
 

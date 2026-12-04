@@ -1,0 +1,17 @@
+codigo,pieza,cantidad,material,medidas_mm,mecanizados
+B01,Banda exterior,1,Contrachapado flexible 8 mm,1389 x 226,Curva R80; inglete trasero
+B02,Banda interior,1,Contrachapado flexible 8 mm,1364 x 226,Curva R72; inglete trasero
+T01,Tapa,1,Contrachapado de roble 18 mm,544 x 240,Pocket 250x170x12; rebaje de asa; mando
+T02,Base,1,Contrachapado de roble 18 mm,544 x 240,4 rebajes Ø32; taladros
+B03,Bafle,1,MDF 18 mm,508 x 226,6 cortes de altavoz; 8 taladros
+B04,Rejilla,1,MDF 12 mm,500 x 210,6 pasos mayores; 8 taladros
+B05,Frente textil,1,Lino + fieltro 14 mm,504 x 214,Patron; margen de grapado
+B06,Divisorio A,1,MDF 18 mm,73 x 226,-
+B07,Divisorio B,1,MDF 18 mm,113 x 144,-
+B08,Bahia techo,1,MDF 18 mm,256 x 113,-
+B09,Bahia frente,1,MDF 18 mm,256 x 82,-
+B10,Bahia lateral,2,MDF 18 mm,113 x 82,-
+B11,Puerta,1,MDF 18 mm,200 x 64,Ventilador Ø38; jack Ø24; rejilla
+B12,Bisel pantalla,1,Nogal 6 mm,244 x 164,Ventana 166x98 R20
+B13,Junta pantalla,1,Espuma EPDM 3 mm,244 x 164,Marco interior 193x111
+B14,Plantilla altavoces,1,MDF 6 mm,540 x 260,1:1; comprobar antes de cortar
