@@ -302,11 +302,11 @@ def p1(pdf):
 # ================================================================== 2 ALZADO / PERFIL
 def p2(pdf):
     s = Sheet("Alzado y perfil", "Dimensiones, pantalla apaisada y posición de los seis altavoces", 2,
-              "1:5", "MDF 18 + roble 18")
+              "1:4", "MDF 18 + roble 18")
     ax = s.ax
 
     # ---------------------------------------------------------- alzado
-    v = View(s, 135, 166, 0.26)
+    v = View(s, 135, 166, 0.25)
     v.fillrect(-P.W / 2, 0, P.W, P.H, fc="#8f8c84", ec=INK, lw=0.7)
     v.fillrect(-P.W / 2, P.H - P.T, P.W, P.T, fc=OAK, ec=INK, lw=0.6, z=0.8)
     v.fillrect(-P.W / 2, 0, P.W, P.T, fc="#77746c", ec=INK, lw=0.4, z=0.75)
@@ -348,7 +348,7 @@ def p2(pdf):
             fontsize=4.8, ha="center", color=GREY)
 
     # ---------------------------------------------------------- perfil
-    w = View(s, 330, 166, 0.26)
+    w = View(s, 330, 166, 0.25)
     w.fill([(0, 0), (P.D, 0), (P.D, P.H), (0, P.H)], fc="#8f8c84", ec=INK, lw=0.7, z=0.6)
     w.fillrect(0, 0, P.D_FRONT, P.T, fc="#77746c", ec=INK, lw=0.4, z=0.75)
     w.fill([(0, P.H - P.T), (P.D_FRONT + 7, P.H - P.T), (P.D_FRONT + 7, P.H), (0, P.H)],
@@ -418,7 +418,7 @@ def p3(pdf):
         ax.text(x, y, str(n), fontsize=4.6, ha="center", va="center",
                 weight="bold", zorder=7)
 
-    v = View(s, 150, 150, 0.30)
+    v = View(s, 150, 150, 0.25)
     # tapa volada (transparente para ver el interior)
     v.fillrect(-P.W / 2 - 5, 0, P.W + 10, P.D_FRONT + 7,
                fc=OAK, ec=INK, lw=0.6, alpha=0.22, z=0.4)
@@ -508,7 +508,7 @@ def p4(pdf):
     cut = dict(fc="#f6f1e7", hatch="//", ec="#8a8a8a", lw=0.5)
 
     # ---------------------------------------------------------- B-B
-    v = View(s, 105, 180, 0.32)
+    v = View(s, 105, 180, 0.2857)
     v.fill([(0, 0), (P.D_FRONT, 0), (P.D_FRONT, P.T), (0, P.T)], **cut, z=0.8)
     v.fill([(0, P.T), (P.T, P.T), (P.T, P.H - P.T), (0, P.H - P.T)], **cut, z=0.8)
     v.fill([(0, P.H - P.T), (P.D_FRONT + 7, P.H - P.T), (P.D_FRONT + 7, P.H), (0, P.H)],
@@ -557,7 +557,7 @@ def p4(pdf):
             ha="center", color=GREY)
 
     # ---------------------------------------------------------- A-A
-    w = View(s, 310, 175, 0.24)
+    w = View(s, 310, 175, 0.20)
     # trasero, bafle y rejilla
     w.fillrect(-P.IW / 2, 0, P.IW, P.T, **cut)
     w.fillrect(-P.IW / 2, P.D - P.T, P.IW, P.T, **cut)
@@ -668,7 +668,7 @@ def p5(pdf):
 # ================================================================== 6 FRENTE
 def p6(pdf):
     s = Sheet("Frente de lino", "Rejilla, bisel y pantalla: el sándwich desmontable", 6,
-              "1:4 / 1:2", "Roble + MDF + lino")
+              "1:4 / 1:2 / 1:1", "Roble + MDF + lino")
     ax = s.ax
 
     ax.text(24, 254,
@@ -767,11 +767,11 @@ def p6(pdf):
 # ================================================================== 7 TRASERA / PATAS / CONEXION
 def p7(pdf):
     s = Sheet("Trasera, patas y conexionado", "Puerta de servicio, apoyo y esquema eléctrico", 7,
-              "1:5 / 1:2", "Roble + latón")
+              "1:4 / 1:2", "Roble + latón")
     ax = s.ax
 
     # ---------------------------------------------------------- trasera
-    r = View(s, 115, 200, 0.24)
+    r = View(s, 118, 200, 0.25)
     r.fillrect(-P.W / 2, 0, P.W, P.H, fc="#8f8c84", ec=INK, lw=0.6, z=0.6)
     r.fillrect(-P.W / 2 - 5, P.H - P.T, P.W + 10, P.T, fc=OAK, ec=INK, lw=0.5, z=0.8)
     r.fillrect(-P.DOOR_W / 2, 25, P.DOOR_W, P.DOOR_H, fc=OAK, ec=INK, lw=0.6, z=0.9)
@@ -895,7 +895,7 @@ def p7(pdf):
 # ================================================================== 8 PIELES / MONTAJE
 def p8(pdf):
     s = Sheet("Pieles y montaje", "Tres frentes intercambiables y secuencia de armado", 8,
-              "1:2", "Lino · roble · acero")
+              "—", "Lino · roble · acero")
     ax = s.ax
 
     ax.text(24, 240, "TRES PIELES, UN MISMO MARCO", fontsize=6.6, weight="bold")
